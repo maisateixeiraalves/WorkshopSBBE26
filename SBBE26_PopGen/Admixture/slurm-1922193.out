@@ -1,0 +1,17 @@
+
+Anexando pacote: ‘ggpubr’
+
+O seguinte objeto é mascarado por ‘package:cowplot’:
+
+    get_legend
+
+Registering fonts with R
+Carregando pacotes exigidos: sysfonts
+Carregando pacotes exigidos: showtextdb
+
+Anexando pacote: ‘showtextdb’
+
+O seguinte objeto é mascarado por ‘package:extrafont’:
+
+    font_install
+

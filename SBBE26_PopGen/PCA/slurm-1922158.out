@@ -1,0 +1,26 @@
+
+Anexando pacote: ‘ggpubr’
+
+O seguinte objeto é mascarado por ‘package:cowplot’:
+
+    get_legend
+
+Registering fonts with R
+Carregando pacotes exigidos: sysfonts
+Carregando pacotes exigidos: showtextdb
+
+Anexando pacote: ‘showtextdb’
+
+O seguinte objeto é mascarado por ‘package:extrafont’:
+
+    font_install
+
+Mensagen de aviso:
+`aes_string()` was deprecated in ggplot2 3.0.0.
+ℹ Please use tidy evaluation idioms with `aes()`.
+ℹ See also `vignette("ggplot2-in-packages")` for more information. 
+[1] 21.27183
+[1] 15.75975
+[1] 10.93043
+Houve 37 avisos (use warnings() para vê-los)
+Houve 37 avisos (use warnings() para vê-los)
